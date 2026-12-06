@@ -1,0 +1,7 @@
+Model,Intervention,Mean T (days),Path 2 critical,P(T > 18),P(T > 20)
+Gaussian,Baseline,15.148,9.83%,4.67%,0.24%
+Gaussian,A: Shorten C,14.969,11.02%,3.71%,0.17%
+Gaussian,B: Reduce F CV,15.096,7.46%,4.43%,0.21%
+Lognormal,Baseline,15.188,10.02%,6.45%,0.92%
+Lognormal,A: Shorten C,15.009,11.05%,5.54%,0.80%
+Lognormal,B: Reduce F CV,15.123,7.71%,5.81%,0.70%
